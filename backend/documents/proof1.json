@@ -1,0 +1,11 @@
+{
+  "proofId": "proof_1755844336168",
+  "verifiedFields": [
+    "name",
+    "age",
+    "citizenship",
+    "landId",
+    "aadhaarHash"
+  ],
+  "timestamp": "2025-08-22T06:32:16.170Z"
+}

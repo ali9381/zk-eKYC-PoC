@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>zk-eKYC PoC</title>
+</head>
+<body>
+  <h2>Upload Document for ZK Proof</h2>
+  <input type="file" id="upload"/>
+  <button onclick="uploadDocument()">Upload & Generate Proof</button>
+  <p id="status"></p>
+
+  <script>
+    function uploadDocument() {
+      const file = document.getElementById('upload').files[0];
+      if(!file) return alert("Please upload a JSON document");
+      
+      const reader = new FileReader();
+      reader.onload = async (e) => {
+        const doc = e.target.result;
+        document.getElementById('status').innerText = "Uploading document and generating proof...";
+        
+        // Simulate backend processing
+        setTimeout(() => {
+          document.getElementById('status').innerText = "✅ Proof generation simulated. Check backend logs.";
+        }, 2000);
+      };
+      reader.readAsText(file);
+    }
+  </script>
+</body>
+</html>
+
